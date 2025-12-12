@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<artifactId>onl_list_customer_login_indicators</artifactId>
+		<groupId>com.bbva.pbtq</groupId>
+		<version>0.2.3</version>
+		<relativePath>../../</relativePath>
+	</parent>
+	<groupId>com.bbva.pbtq</groupId>
+	<artifactId>LIBRARIES-onl_list_customer_login_indicators</artifactId>
+	<version>0.2.3</version>
+	<packaging>pom</packaging>
+	<name>LIBRARIES-onl_list_customer_login_indicators</name>
+	<modules>
+		<module>PBTQR017</module>
+		<module>PBTQR017IMPL</module>
+	</modules>
+</project>

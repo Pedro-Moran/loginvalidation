@@ -1,0 +1,12 @@
+{
+    "method": "$testCase.fatca.methodCreate",
+    "customerTaxIndicatorsEntity": {
+        "customerId": "$testCase.fatca.customerId",
+        "residenceCountryId": "$testCase.fatca.residenceCountryId",
+        "frgnTaxRegltyType": "$testCase.fatca.frgnTaxRegltyType",
+        "countryId": "$testCase.fatca.countryId",
+        "entityId": "$testCase.fatca.entityId",
+        "userAuditId": "$testCase.fatca.userAuditId",
+        "auditDate": "$testCase.fatca.auditDate"
+    }
+}

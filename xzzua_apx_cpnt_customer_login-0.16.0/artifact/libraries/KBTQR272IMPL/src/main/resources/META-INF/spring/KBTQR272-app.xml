@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:osgi="http://www.springframework.org/schema/osgi" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/osgi http://www.springframework.org/schema/osgi/spring-osgi.xsd">
+	<bean id="kbtqR272" class="com.bbva.kbtq.lib.r272.impl.KBTQR272Impl" parent="kbtqR272Abstract">
+		<property name="kbtqR152" ref="kbtqR152"/>
+		<property name="kbtqR407" ref="kbtqR407"/>
+		<property name="kbtqR704" ref="kbtqR704"/>
+		<property name="kbtqR274" ref="kbtqR274"/>
+		<property name="kbtqR176" ref="kbtqR176"/>
+		<property name="kbtqR278" ref="kbtqR278"/>
+		<property name="kbtqR743" ref="kbtqR743"/>
+	</bean>
+</beans>

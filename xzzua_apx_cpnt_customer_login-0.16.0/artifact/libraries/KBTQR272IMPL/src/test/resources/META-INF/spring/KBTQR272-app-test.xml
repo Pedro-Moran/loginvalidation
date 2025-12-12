@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jdbc="http://www.springframework.org/schema/jdbc" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/jdbc http://www.springframework.org/schema/jdbc/spring-jdbc.xsd">
+	<bean id="kbtqR152" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r152.KBTQR152"/>
+	</bean>
+	<bean id="kbtqR407" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r407.KBTQR407"/>
+	</bean>
+	<bean id="kbtqR704" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r704.KBTQR704"/>
+	</bean>
+	<bean id="kbtqR274" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r274.KBTQR274"/>
+	</bean>
+	<bean id="kbtqR176" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r176.KBTQR176"/>
+	</bean>
+	<bean id="kbtqR278" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r278.KBTQR278"/>
+	</bean>
+	<bean id="kbtqR743" class="org.mockito.Mockito" factory-method="mock">
+		<constructor-arg value="com.bbva.kbtq.lib.r743.KBTQR743" />
+	</bean>
+</beans>

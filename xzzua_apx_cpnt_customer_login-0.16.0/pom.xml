@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<artifactId>elara-project</artifactId>
+		<groupId>com.bbva.elara</groupId>
+		<version>7.14.7</version>
+	</parent>
+	<artifactId>xzzua_apx_cpnt_customer_login</artifactId>
+	<groupId>com.bbva.kbtq</groupId>
+	<version>0.16.0</version>
+	<packaging>pom</packaging>
+	<name>xzzua_apx_cpnt_customer_login</name>
+	<description>Deployment unit xzzua_apx_cpnt_customer_login of uuaa kbtq</description>
+	<properties>
+		<apx.core.online.version>7.14.7</apx.core.online.version>
+		<outputDirectoryDTOs>../../../target/dtos</outputDirectoryDTOs>
+		<outputDirectoryLibraries>../../../target/libraries</outputDirectoryLibraries>
+		<outputDirectoryTransactions>../../../target/transactions</outputDirectoryTransactions>
+		<jacoco.no.coverage>0.00</jacoco.no.coverage>
+		<jacoco.min.coverage>0.80</jacoco.min.coverage>
+		<jacoco.type.coverage>COMPLEXITY</jacoco.type.coverage>
+		<!-- DTO's -->
+		<kbtqc108.version>[0.0,)</kbtqc108.version>
+		<kbtqc400.version>[0.0,)</kbtqc400.version>
+		<kbtqc109.version>[0.0,)</kbtqc109.version>
+		<!-- LIBS -->
+		<kbtqr152.version>[0.0,)</kbtqr152.version>
+		<kbtqr407.version>[0.0,)</kbtqr407.version>
+		<kbtqr704.version>[0.0,)</kbtqr704.version>
+		<kbtqr274.version>[0.0,)</kbtqr274.version>
+		<kbtqr278.version>[0.0,)</kbtqr278.version>
+		<kbtqr176.version>[0.0,)</kbtqr176.version>
+		<kbtqr743.version>[0.0,)</kbtqr743.version>
+	</properties>
+	<modules>
+		<module>artifact/dtos</module>
+		<module>artifact/libraries</module>
+		<module>artifact/transactions</module>
+	</modules>
+</project>

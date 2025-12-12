@@ -1,0 +1,3 @@
+# KBTQT272-01-ZZ
+
+It manages the contextual data from a logged customer. For example, personal data, economic information…

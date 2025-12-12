@@ -1,0 +1,12 @@
+{
+    "component": "r2artifact",
+    "repoName": "onl_list_customer_login_indicators",
+    "uuaa": "pbtq",
+    "slave_label": "apx",
+    "extra_properties": null,
+    "apxrepoBranch": "master",
+    "componentPaaSId": "onl_list_customer_login_indicators",
+    "appPaaSId": "pbtq",
+    "proyectPaaSId": "pe.pbtq.app-id-20743.dsg",
+    "resource_type": "du_online"
+}

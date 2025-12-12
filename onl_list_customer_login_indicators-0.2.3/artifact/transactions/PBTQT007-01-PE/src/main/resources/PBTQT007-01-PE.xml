@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<transaction xmlns="http://www.w3schools.com" transactionName="PBTQT007" application="PBTQ" version="01" country="PE" language="ES">
+	<paramsIn>
+		<parameter order="1" name="customerId" mandatory="1" type="String" size="8"/>
+	</paramsIn>
+	<paramsOut>
+		<parameter order="1" name="customerId" mandatory="0" type="String" size="15"/>
+		<list order="2" name="indicators" mandatory="0">
+			<dto order="1" name="Type" mandatory="0" package="com.bbva.pbtq.dto.c034.IndicatorLoginDTO" artifactId="PBTQC034">
+				<parameter order="1" name="id" mandatory="0" type="String" size="50"/>
+				<parameter order="2" name="isActive" mandatory="0" type="String" size="1"/>
+				<parameter order="3" name="description" mandatory="0" type="String" size="40"/>
+			</dto>
+		</list>
+		<list order="3" name="nationalities" mandatory="0">
+			<dto order="1" name="Type" mandatory="0" package="com.bbva.pbtq.dto.c034.NationalityDTO" artifactId="PBTQC034">
+				<parameter order="1" name="id" mandatory="0" type="String" size="3"/>
+				<parameter order="2" name="description" mandatory="0" type="String" size="60"/>
+			</dto>
+		</list>
+		<parameter order="4" name="notificationTotal" mandatory="0" type="String" size="10"/>
+	</paramsOut>
+	<description>Transaccion encargada de devolver los ultimos indicadores del cliente</description>
+</transaction>

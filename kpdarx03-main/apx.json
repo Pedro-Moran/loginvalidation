@@ -1,0 +1,12 @@
+{
+    "component": "r2artifact",
+    "repoName": "kpdarx03",
+    "uuaa": "kpda",
+    "slave_label": "apx",
+    "extra_properties": null,
+    "apxrepoBranch": "master",
+    "componentPaaSId": "kpdarx03",
+    "appPaaSId": "kpda",
+    "proyectPaaSId": "gl.kpda.app-id-1664293.dsg",
+    "resource_type": "lib"
+}

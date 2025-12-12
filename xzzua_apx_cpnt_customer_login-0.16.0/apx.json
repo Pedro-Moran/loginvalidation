@@ -1,0 +1,12 @@
+{
+    "component": "r2artifact",
+    "repoName": "xzzua_apx_cpnt_customer_login",
+    "uuaa": "kbtq",
+    "slave_label": "apx",
+    "extra_properties": null,
+    "apxrepoBranch": "master",
+    "componentPaaSId": "xzzua_apx_cpnt_customer_login",
+    "appPaaSId": "kbtq",
+    "proyectPaaSId": "gl.kbtq.app-id-12852.dsg",
+    "resource_type": "du_online"
+}

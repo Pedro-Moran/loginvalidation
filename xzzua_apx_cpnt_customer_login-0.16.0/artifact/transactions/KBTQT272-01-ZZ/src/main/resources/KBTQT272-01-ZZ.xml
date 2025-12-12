@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<transaction xmlns="http://www.w3schools.com" transactionName="KBTQT272" application="KBTQ" version="01" country="ZZ" language="ES">
+	<paramsIn>
+		<parameter order="1" name="customerId" mandatory="1" type="String" size="15"/>
+	</paramsIn>
+	<paramsOut>
+		<dto order="1" name="customer" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.Customer" artifactId="KBTQC108">
+			<dto order="1" name="personType" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.PersonType" artifactId="KBTQC108">
+				<parameter order="1" name="id" mandatory="1" type="String" size="50"/>
+				<dto order="2" name="naturalPersonType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.NaturalPersonType" artifactId="KBTQC108">
+					<parameter order="1" name="firstName" mandatory="1" type="String" size="100"/>
+					<parameter order="2" name="lastName" mandatory="1" type="String" size="100"/>
+					<parameter order="3" name="middleName" mandatory="0" type="String" size="100"/>
+					<parameter order="4" name="secondLastName" mandatory="0" type="String" size="100"/>
+					<dto order="5" name="birthData" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.BirthData" artifactId="KBTQC108">
+						<parameter order="1" name="birthDate" mandatory="1" type="Date (YYYY-MM-DD)" size="0"/>
+					</dto>
+					<dto order="6" name="gender" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Gender" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+					</dto>
+				</dto>
+				<dto order="3" name="legalPersonType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.LegalPersonType" artifactId="KBTQC108">
+					<parameter order="1" name="legalName" mandatory="1" type="String" size="100"/>
+				</dto>
+			</dto>
+			<dto order="2" name="identityDocument" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.IdentityDocument" artifactId="KBTQC108">
+				<dto order="1" name="documentType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.DocumentType" artifactId="KBTQC108">
+					<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+				</dto>
+				<parameter order="2" name="documentNumber" mandatory="1" type="String" size="100"/>
+			</dto>
+			<dto order="3" name="bank" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Bank" artifactId="KBTQC108">
+				<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+				<dto order="2" name="branch" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Branch" artifactId="KBTQC108">
+					<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+				</dto>
+			</dto>
+			<list order="4" name="segments" mandatory="0">
+				<dto order="1" name="Type" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Segments" artifactId="KBTQC108">
+					<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+				</dto>
+			</list>
+			<list order="5" name="questionnaires" mandatory="0">
+				<dto order="1" name="Type" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Questionnaire" artifactId="KBTQC108">
+					<parameter order="1" name="questionnaireType" mandatory="1" type="String" size="255"/>
+					<dto order="3" name="indicatorType" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="4" name="country" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="5" name="bank" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="6" name="residenceCountry" mandatory="1" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="7" name="status" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Status" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+						<parameter order="2" name="calculationDate" mandatory="1" type="Date (YYYY-MM-DD)" size="0"/>
+					</dto>
+					<dto order="8" name="classificationType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="9" name="disclaimerType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+					<dto order="10" name="evidenceType" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.BasicData" artifactId="KBTQC108">
+						<parameter order="1" name="id" mandatory="1" type="String" size="255"/>
+					</dto>
+				</dto>
+			</list>
+			<dto order="6" mandatory="0" name="taxpayerIdentification" package="com.bbva.kbtq.dto.logins.domain.TaxpayerIdentification" artifactId="KBTQC108">
+				<parameter order="1" name="documentNumber" type="String" size="60" mandatory="1"/>
+			</dto>
+			<list order="7" name="classifications" mandatory="0">
+				<dto order="1" name="Type" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Classification" artifactId="KBTQC108">
+					<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+					<parameter order="2" name="description" mandatory="0" type="String" size="100"/>
+					<list order="3" name="segments" mandatory="0">
+						<dto order="1" name="Type" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Segment" artifactId="KBTQC108">
+							<parameter order="1" name="id" mandatory="1" type="String" size="100"/>
+							<parameter order="2" name="creationDate" mandatory="0" type="Date (YYYY-MM-DD)" size="0"/>
+						</dto>
+					</list>
+					<dto order="4" name="sector" mandatory="0" package="com.bbva.kbtq.dto.segmentations.domain.Sector" artifactId="KBTQC108">
+						<dto order="1" name="subSector" mandatory="0" package="com.bbva.kbtq.dto.segmentations.domain.SubSector" artifactId="KBTQC108">
+							<parameter order="1" name="id" mandatory="1" type="String" size="1000"/>
+						</dto>
+						<parameter order="2" name="id" mandatory="1" type="String" size="1000"/>
+					</dto>
+				</dto>
+			</list>
+			<dto order="8" name="status" mandatory="0" package="com.bbva.kbtq.dto.logins.domain.Status" artifactId="KBTQC108">
+				<parameter order="1" name="id" mandatory="1" type="String" size="1000"/>
+			</dto>
+		</dto>
+	</paramsOut>
+	<description>It manages the contextual data from a logged customer. For example, personal data, economic information…</description>
+</transaction>

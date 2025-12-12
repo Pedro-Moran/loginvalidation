@@ -1,0 +1,21 @@
+{
+    "id": "$testCase.customerCreate.id",
+    "customerId": "$testCase.customerCreate.customerId",
+    "entityId": "$testCase.customerCreate.entityId",
+    "countryId": "$testCase.customerCreate.countryId",
+    "customerTypeId": "$testCase.customerCreate.customerTypeId",
+    "customerName": "$testCase.customerCreate.customerName",
+    "personalId": "$testCase.customerCreate.personalId",
+    "personalType": "$testCase.customerCreate.personalType",
+    "website":"$testCase.customerCreate.website",
+    "employeesNumber":"$testCase.customerCreate.employeesNumber",
+    "personNameSuffixType":"$testCase.customerCreate.personNameSuffixType",
+    "middleName":"$testCase.customerCreate.middleName",
+    "lastName":"$testCase.customerCreate.lastName",
+    "secondLastName":"$testCase.customerCreate.secondLastName",
+    "phoneId":"$testCase.customerCreate.phoneId",
+    "email":"$testCase.customerCreate.email",
+    "phoneType":"$testCase.customerCreate.phoneType",
+    "birthdate":"$testCase.customerCreate.birthdate",
+    "genderType":"$testCase.customerCreate.genderType"
+}

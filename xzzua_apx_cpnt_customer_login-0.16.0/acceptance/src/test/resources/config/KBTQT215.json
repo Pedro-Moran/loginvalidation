@@ -1,0 +1,5 @@
+{
+
+  "customerId": "$testCase.customerReadDelete.customerId"
+
+}

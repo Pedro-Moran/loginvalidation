@@ -1,0 +1,26 @@
+{
+    "method": "$testCase.fatca.methodCreate",
+    "customerTaxIndicatorsEntity": {
+        "customerId": "$testCase.fatca.customerId",
+        "residenceCountryId": "$testCase.fatca.residenceCountryId",
+        "frgnTaxRegltyType": "$testCase.fatca.frgnTaxRegltyType",
+        "countryId": "$testCase.fatca.countryId",
+        "entityId": "$testCase.fatca.entityId",
+        "ftrFormStatusType": "$testCase.fatca.ftrFormStatusType",
+        "ftrFormTmpClsType": "$testCase.fatca.ftrFormTmpClsType",
+        "ftrFormClsDate": "$testCase.fatca.ftrFormClsDate",
+        "mainLocalBranchId": "$testCase.fatca.mainLocalBranchId",
+        "lastChangeEntityId": "$testCase.fatca.lastChangeEntityId",
+        "lastChangeBranchId": "$testCase.fatca.lastChangeBranchId",
+        "terminalLastModifyId": "$testCase.fatca.terminalLastModifyId",
+        "userAuditId": "$testCase.fatca.userAuditId",
+        "auditDate": "$testCase.fatca.auditDate",
+        "recordFunclUpdateDate": "$testCase.fatca.recordFunclUpdateDate",
+        "operationalAuditDate": "$testCase.fatca.operationalAuditDate",
+        "auditOperuseId": "$testCase.fatca.auditOperuseId",
+        "recordUpdateType": "$testCase.fatca.recordUpdateType",
+        "conciliationId": "$testCase.fatca.conciliationId",
+        "ftrRsdFrmDisclaimerType": "$testCase.fatca.ftrRsdFrmDisclaimerType",
+        "ftrFormEvidenceType": "$testCase.fatca.ftrFormEvidenceType"
+    }
+}

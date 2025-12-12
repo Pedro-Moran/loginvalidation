@@ -1,0 +1,4 @@
+{
+    "method": "$testCase.fatca.methodDelete",
+    "customerId": "$testCase.fatca.customerId"
+}
